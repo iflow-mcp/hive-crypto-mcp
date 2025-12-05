@@ -1,5 +1,5 @@
 {
-  "name": "mcp-hive",
+  "name": "@iflow-mcp/hive-crypto-mcp",
   "version": "0.1.0",
   "description": "MCP server for Hive Intelligence crypto and Web3 search",
   "type": "module",
